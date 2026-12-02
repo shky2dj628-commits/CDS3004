@@ -1,0 +1,4 @@
+model,accuracy,fail_precision,fail_recall,fail_f1,fail_ap
+Baseline (All Pass),0.672,0.0,0.0,0.0,0.328
+Decision Tree (Tuned),0.529,0.361,0.564,0.44,0.391
+Random Forest (Tuned),0.639,0.457,0.538,0.494,0.466
